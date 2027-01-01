@@ -51,6 +51,16 @@
     <Row Name="ICON_ATLAS_MC_LEADER_HU" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_HU_ICON_45.dds"/>
     <Row Name="ICON_ATLAS_MC_LEADER_HU" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_HU_ICON_32.dds"/>
 
+    <!-- 江泽民圆形头像：独立图集 -->
+    <Row Name="ICON_ATLAS_MC_LEADER_JIANG" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_JIANG_ICON_256.dds"/>
+    <Row Name="ICON_ATLAS_MC_LEADER_JIANG" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_JIANG_ICON_80.dds"/>
+    <Row Name="ICON_ATLAS_MC_LEADER_JIANG" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_JIANG_ICON_64.dds"/>
+    <Row Name="ICON_ATLAS_MC_LEADER_JIANG" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_JIANG_ICON_55.dds"/>
+    <Row Name="ICON_ATLAS_MC_LEADER_JIANG" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_JIANG_ICON_50.dds"/>
+    <Row Name="ICON_ATLAS_MC_LEADER_JIANG" IconSize="48" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_JIANG_ICON_48.dds"/>
+    <Row Name="ICON_ATLAS_MC_LEADER_JIANG" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_JIANG_ICON_45.dds"/>
+    <Row Name="ICON_ATLAS_MC_LEADER_JIANG" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_JIANG_ICON_32.dds"/>
+
     <!-- 总督徽章：素材 = 朱_总督<size>.dds -->
     <Row Name="ICON_ATLAS_MC_GOVERNORS" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="MC_Governors256.dds"/>
     <Row Name="ICON_ATLAS_MC_GOVERNORS" IconSize="128" IconsPerRow="1" IconsPerColumn="1" Filename="MC_Governors128.dds"/>
@@ -71,6 +81,7 @@
     <Row Name="ICON_LEADER_MAO"                Atlas="ICON_ATLAS_MC_LEADER" Index="0"/>
     <Row Name="ICON_LEADER_QIAN_XUESEN"       Atlas="ICON_ATLAS_MC_LEADER_QIAN" Index="0"/>
     <Row Name="ICON_LEADER_HU"                Atlas="ICON_ATLAS_MC_LEADER_HU" Index="0"/>
+    <Row Name="ICON_LEADER_JIANG"             Atlas="ICON_ATLAS_MC_LEADER_JIANG" Index="0"/>
 
     <Row Name="ICON_GOVERNOR_ZHU"            Atlas="ICON_ATLAS_MC_GOVERNORS" Index="0"/>
     <Row Name="ICON_GOVERNOR_ZHU_FILL"       Atlas="ICON_ATLAS_MC_GOVERNORS_FILL" Index="0"/>
@@ -88,6 +99,11 @@
     <Row Name="ICON_UNIT_RED_ARMY_PORTRAIT" OtherName="ICON_UNIT_LINE_INFANTRY_PORTRAIT"/>
     <Row Name="ICON_UNIT_RED_ARMY_WHITE"    OtherName="ICON_UNIT_LINE_INFANTRY_WHITE"/>
     <Row Name="ICON_UNIT_RED_ARMY_BLACK"    OtherName="ICON_UNIT_LINE_INFANTRY_BLACK"/>
+    <Row Name="ICON_UNIT_JIANG_J10"          OtherName="ICON_UNIT_JET_FIGHTER"/>
+    <Row Name="ICON_UNIT_JIANG_J10_FOW"      OtherName="ICON_UNIT_JET_FIGHTER_FOW"/>
+    <Row Name="ICON_UNIT_JIANG_J10_PORTRAIT" OtherName="ICON_UNIT_JET_FIGHTER_PORTRAIT"/>
+    <Row Name="ICON_UNIT_JIANG_J10_WHITE"    OtherName="ICON_UNIT_JET_FIGHTER_WHITE"/>
+    <Row Name="ICON_UNIT_JIANG_J10_BLACK"    OtherName="ICON_UNIT_JET_FIGHTER_BLACK"/>
     <Row Name="ICON_BUILDING_QIAN_MECHANICS_CLASS"      OtherName="ICON_BUILDING_RESEARCH_LAB"/>
     <Row Name="ICON_BUILDING_QIAN_MECHANICS_CLASS_FOW"  OtherName="ICON_BUILDING_RESEARCH_LAB_FOW"/>
     <Row Name="ICON_DISTRICT_HU_NEIGHBORHOOD"           OtherName="ICON_DISTRICT_NEIGHBORHOOD"/>

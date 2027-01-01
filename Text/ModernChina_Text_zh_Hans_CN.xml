@@ -17,6 +17,10 @@
     <Row Language="zh_Hans_CN" Tag="LOC_LEADER_HU_QUOTE" Text="科学发展观，第一要义是发展，核心是以人为本，基本要求是全面协调可持续，根本方法是统筹兼顾。"/>
     <Row Language="zh_Hans_CN" Tag="LOC_LOADING_INFO_LEADER_HU" Text="他把发展的尺度从单一的增长数字，扩展到人与人、社会与自然之间的协调。社区成为城市的公共客厅，文化、娱乐与知识在同一片街区相连；每一项建设都与周围彼此支撑，让现代化最终回到人的生活之中。"/>
 
+    <Row Language="zh_Hans_CN" Tag="LOC_LEADER_JIANG_NAME" Text="江泽民"/>
+    <Row Language="zh_Hans_CN" Tag="LOC_LEADER_JIANG_QUOTE" Text="创新是一个民族进步的灵魂，是一个国家兴旺发达的不竭动力。"/>
+    <Row Language="zh_Hans_CN" Tag="LOC_LOADING_INFO_LEADER_JIANG" Text="他把国家发展的坐标从增长速度转向代表最广大人民根本利益的长期建设。军营与校园彼此照应，河流两岸的工地昼夜不息，市场经济在制度与创新之间寻找新的秩序；当城市与人才一同成长，一个面向新世纪的现代中国也正在成形。"/>
+
     <Row Language="zh_Hans_CN" Tag="LOC_TRAIT_CIVILIZATION_CHINESE_CHARACTERISTICS_NAME" Text="中国化"/>
     <Row Language="zh_Hans_CN" Tag="LOC_TRAIT_CIVILIZATION_CHINESE_CHARACTERISTICS_DESCRIPTION" Text="尤里卡和鼓舞额外提供 10% 的科技和市政。当你清除蛮族营地、建立一条贸易路线，以及获得一座与原始首都不在同一大陆的城市时，获得一项随机的不高于当前所处时代的尤里卡或鼓舞。若获得的尤里卡或鼓舞已被触发，则直接解锁该项科技或市政。"/>
 
@@ -29,6 +33,9 @@
     <Row Language="zh_Hans_CN" Tag="LOC_TRAIT_LEADER_HU_SCIENTIFIC_OUTLOOK_NAME" Text="科学发展观"/>
     <Row Language="zh_Hans_CN" Tag="LOC_TRAIT_LEADER_HU_SCIENTIFIC_OUTLOOK_DESCRIPTION" Text="你的社区由「历史记录」解锁，并且拥有可用社区的城市忠诚度始终为满值。社区可以建造娱乐中心和剧院广场对应的建筑。每建成一座代表大会，获得 1 个建造者。你的改良设施与至少一个改良设施相邻时，获得 +1 食物、+1 生产力、+1 金币、+1 科技、+1 文化和 +1 信仰。"/>
 
+    <Row Language="zh_Hans_CN" Tag="LOC_TRAIT_LEADER_JIANG_THREE_REPRESENTS_NAME" Text="三个代表"/>
+    <Row Language="zh_Hans_CN" Tag="LOC_TRAIT_LEADER_JIANG_THREE_REPRESENTS_DESCRIPTION" Text="你的军营与商业中心不能位于同一城市，也不能相邻。军营与学院提供等同于其相邻加成的文化。你的兵营、马厩与图书馆提供等同于所在区域相邻加成的生产力；兵工厂与大学提供等同于所在区域相邻加成的食物。你建造「代表大会」项目所需的生产力 -50%。你的商业中心从相邻河流获得的金币由 +2 改为 +5。在相邻河流的城市中建造区域和建筑时，生产力 +30%。"/>
+
     <Row Language="zh_Hans_CN" Tag="LOC_DISTRICT_CONGRESS_NAME" Text="代表大会"/>
     <Row Language="zh_Hans_CN" Tag="LOC_DISTRICT_CONGRESS_DESCRIPTION" Text="现代中国独有区域，只有现代中国能够建造，替代该文明的市政广场；其他文明仍使用原版市政广场。由「国家劳动力」市政解锁。你的文明没有代表大会总数限制，但每座城市最多建造一座。除你文明的首座代表大会外，其他代表大会不能建造建筑，建成时不奖励总督点数，也不占用区域位。建成代表大会的城市可获得项目「工作重心」。"/>
 
@@ -39,6 +46,9 @@
     <Row Language="zh_Hans_CN" Tag="LOC_ABILITY_RED_ARMY_NAME" Text="穿山隧道"/>
     <Row Language="zh_Hans_CN" Tag="LOC_ABILITY_RED_ARMY_DESCRIPTION" Text="该单位拥有 1 次建造次数，可在相邻的山脉上修建穿山隧道。"/>
 
+    <Row Language="zh_Hans_CN" Tag="LOC_UNIT_JIANG_J10_NAME" Text="歼-10"/>
+    <Row Language="zh_Hans_CN" Tag="LOC_UNIT_JIANG_J10_DESCRIPTION" Text="江的特色原子能时代空军战斗机单位，替代喷气式战斗机。进攻时无视防空炮等单位的防空火力。与其他空军单位战斗时 +20 战斗力。首次建造完成时，获得一项随机的尚未研发的科技（未来科技除外）。"/>
+
     <Row Language="zh_Hans_CN" Tag="LOC_BUILDING_QIAN_MECHANICS_CLASS_NAME" Text="力学班"/>
     <Row Language="zh_Hans_CN" Tag="LOC_BUILDING_QIAN_MECHANICS_CLASS_DESCRIPTION" Text="钱学森的特色建筑，替代研究实验室，由「工业化」解锁。+5 科技值。供电充足时额外 +10 科技值。+1 公民槽位，每回合 +2 大科学家点数。提供等同于学院区相邻科技加成的文化值。"/>
     <Row Language="zh_Hans_CN" Tag="LOC_BUILDING_HU_NEIGHBORHOOD_BUILDING_DESCRIPTION" Text="胡锦涛的社区可用建筑，可在社区区域中建造。"/>
@@ -46,6 +56,7 @@
     <Row Language="zh_Hans_CN" Tag="LOC_MC_HOLY_SITE_ADJACENCY" Text="每相邻一个区域 +2 信仰"/>
     <Row Language="zh_Hans_CN" Tag="LOC_MC_CONGRESS_ADJACENCY_PRODUCTION" Text="每相邻一个区域 +2 生产力"/>
     <Row Language="zh_Hans_CN" Tag="LOC_MC_CONGRESS_ADJACENCY_CULTURE" Text="每相邻一个区域 +2 文化"/>
+    <Row Language="zh_Hans_CN" Tag="LOC_DISTRICT_MC_JIANG_RIVER_GOLD" Text="相邻河流 +3 金币"/>
 
     <Row Language="zh_Hans_CN" Tag="LOC_PROJECT_MC_WORK_ECONOMY_NAME" Text="工作重心—经济民生建设"/>
     <Row Language="zh_Hans_CN" Tag="LOC_PROJECT_MC_WORK_ECONOMY_DESCRIPTION" Text="持续 20 回合。该城市的金币和食物产出 +15%。在该状态下，该城市每有一个区域及其建筑建成，+1 贸易路线容量。"/>

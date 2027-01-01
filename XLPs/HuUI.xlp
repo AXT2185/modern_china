@@ -18,6 +18,8 @@
 		<Element><m_EntryID text="LEADER_HU_ICON_45"/><m_ObjectName text="LEADER_HU_ICON_45"/></Element>
 		<Element><m_EntryID text="LEADER_HU_ICON_32"/><m_ObjectName text="LEADER_HU_ICON_32"/></Element>
 		<Element><m_EntryID text="LEADER_HU_NEUTRAL"/><m_ObjectName text="LEADER_HU_NEUTRAL"/></Element>
+		<Element><m_EntryID text="LEADER_HU_PLACARD_TRANSPARENT"/><m_ObjectName text="LEADER_HU_PLACARD_TRANSPARENT"/></Element>
+		<Element><m_EntryID text="LEADER_HU_PLACARD_BACKGROUND"/><m_ObjectName text="LEADER_HU_PLACARD_BACKGROUND"/></Element>
 	</m_Entries>
 	<m_AllowedPlatforms>
 		<Element>WINDOWS</Element>

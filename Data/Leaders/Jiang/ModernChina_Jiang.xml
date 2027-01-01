@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Jiang Zemin: "Three Represents" leader modifiers and requirements. -->
+<GameData>
+
+  <Modifiers>
+    <!-- District adjacency mirroring. -->
+    <Row>
+      <ModifierId>MC_JIANG_CAMPUS_CULTURE_FROM_ADJACENCY</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_BASED_ON_ADJACENCY_BONUS</ModifierType>
+      <SubjectRequirementSetId>DISTRICT_IS_CAMPUS</SubjectRequirementSetId>
+    </Row>
+    <Row>
+      <ModifierId>MC_JIANG_ENCAMPMENT_CULTURE_FROM_ADJACENCY</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_BASED_ON_ADJACENCY_BONUS</ModifierType>
+      <SubjectRequirementSetId>DISTRICT_IS_ENCAMPMENT</SubjectRequirementSetId>
+    </Row>
+
+    <!-- Building-conditional mirrors; the yield is applied to the parent district. -->
+    <Row>
+      <ModifierId>MC_JIANG_LIBRARY_CAMPUS_PRODUCTION_FROM_ADJACENCY</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_BASED_ON_ADJACENCY_BONUS</ModifierType>
+      <SubjectRequirementSetId>MC_JIANG_REQSET_CAMPUS_HAS_LIBRARY</SubjectRequirementSetId>
+    </Row>
+    <Row>
+      <ModifierId>MC_JIANG_UNIVERSITY_CAMPUS_FOOD_FROM_ADJACENCY</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_BASED_ON_ADJACENCY_BONUS</ModifierType>
+      <SubjectRequirementSetId>MC_JIANG_REQSET_CAMPUS_HAS_UNIVERSITY</SubjectRequirementSetId>
+    </Row>
+    <Row>
+      <ModifierId>MC_JIANG_BARRACKS_ENCAMPMENT_PRODUCTION_FROM_ADJACENCY</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_BASED_ON_ADJACENCY_BONUS</ModifierType>
+      <SubjectRequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_BARRACKS</SubjectRequirementSetId>
+    </Row>
+    <Row>
+      <ModifierId>MC_JIANG_STABLE_ENCAMPMENT_PRODUCTION_FROM_ADJACENCY</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_BASED_ON_ADJACENCY_BONUS</ModifierType>
+      <SubjectRequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_STABLE</SubjectRequirementSetId>
+    </Row>
+    <Row>
+      <ModifierId>MC_JIANG_ARMORY_ENCAMPMENT_FOOD_FROM_ADJACENCY</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_BASED_ON_ADJACENCY_BONUS</ModifierType>
+      <SubjectRequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_ARMORY</SubjectRequirementSetId>
+    </Row>
+
+    <!-- Congress Work Focus projects take half the turns. -->
+    <Row>
+      <ModifierId>MC_JIANG_CONGRESS_WORK_ECONOMY_FASTER</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_PROJECT_PRODUCTION</ModifierType>
+    </Row>
+    <Row>
+      <ModifierId>MC_JIANG_CONGRESS_WORK_CULTURE_FASTER</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_PROJECT_PRODUCTION</ModifierType>
+    </Row>
+    <Row>
+      <ModifierId>MC_JIANG_CONGRESS_WORK_TECH_FASTER</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_PROJECT_PRODUCTION</ModifierType>
+    </Row>
+
+    <!-- River-backed construction and Commercial Hub river adjacency. -->
+    <Row>
+      <ModifierId>MC_JIANG_RIVER_BUILDING_PRODUCTION</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_ADJACENT_RIVER_BUILDING_PRODUCTION</ModifierType>
+    </Row>
+    <Row>
+      <ModifierId>MC_JIANG_RIVER_DISTRICT_PRODUCTION</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_ADJACENT_RIVER_DISTRICT_PRODUCTION</ModifierType>
+    </Row>
+    <Row>
+      <ModifierId>MC_JIANG_COMMERCIAL_HUB_RIVER_GOLD_UPGRADE</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_CITIES_RIVER_ADJACENCY</ModifierType>
+    </Row>
+
+    <!-- J-10: +20 Combat Strength against air-domain units. -->
+    <Row>
+      <ModifierId>MC_JIANG_J10_BONUS_VS_AIR</ModifierId>
+      <ModifierType>MODIFIER_PLAYER_UNITS_ADJUST_COMBAT_STRENGTH</ModifierType>
+      <SubjectRequirementSetId>MC_JIANG_REQSET_J10_VS_AIR</SubjectRequirementSetId>
+      <SubjectStackLimit>1</SubjectStackLimit>
+    </Row>
+  </Modifiers>
+
+  <ModifierArguments>
+    <Row><ModifierId>MC_JIANG_CAMPUS_CULTURE_FROM_ADJACENCY</ModifierId><Name>YieldTypeToGrant</Name><Value>YIELD_CULTURE</Value></Row>
+    <Row><ModifierId>MC_JIANG_CAMPUS_CULTURE_FROM_ADJACENCY</ModifierId><Name>YieldTypeToMirror</Name><Value>YIELD_SCIENCE</Value></Row>
+    <Row><ModifierId>MC_JIANG_ENCAMPMENT_CULTURE_FROM_ADJACENCY</ModifierId><Name>YieldTypeToGrant</Name><Value>YIELD_CULTURE</Value></Row>
+    <Row><ModifierId>MC_JIANG_ENCAMPMENT_CULTURE_FROM_ADJACENCY</ModifierId><Name>YieldTypeToMirror</Name><Value>YIELD_PRODUCTION</Value></Row>
+
+    <Row><ModifierId>MC_JIANG_LIBRARY_CAMPUS_PRODUCTION_FROM_ADJACENCY</ModifierId><Name>YieldTypeToGrant</Name><Value>YIELD_PRODUCTION</Value></Row>
+    <Row><ModifierId>MC_JIANG_LIBRARY_CAMPUS_PRODUCTION_FROM_ADJACENCY</ModifierId><Name>YieldTypeToMirror</Name><Value>YIELD_SCIENCE</Value></Row>
+    <Row><ModifierId>MC_JIANG_UNIVERSITY_CAMPUS_FOOD_FROM_ADJACENCY</ModifierId><Name>YieldTypeToGrant</Name><Value>YIELD_FOOD</Value></Row>
+    <Row><ModifierId>MC_JIANG_UNIVERSITY_CAMPUS_FOOD_FROM_ADJACENCY</ModifierId><Name>YieldTypeToMirror</Name><Value>YIELD_SCIENCE</Value></Row>
+    <Row><ModifierId>MC_JIANG_BARRACKS_ENCAMPMENT_PRODUCTION_FROM_ADJACENCY</ModifierId><Name>YieldTypeToGrant</Name><Value>YIELD_PRODUCTION</Value></Row>
+    <Row><ModifierId>MC_JIANG_BARRACKS_ENCAMPMENT_PRODUCTION_FROM_ADJACENCY</ModifierId><Name>YieldTypeToMirror</Name><Value>YIELD_PRODUCTION</Value></Row>
+    <Row><ModifierId>MC_JIANG_STABLE_ENCAMPMENT_PRODUCTION_FROM_ADJACENCY</ModifierId><Name>YieldTypeToGrant</Name><Value>YIELD_PRODUCTION</Value></Row>
+    <Row><ModifierId>MC_JIANG_STABLE_ENCAMPMENT_PRODUCTION_FROM_ADJACENCY</ModifierId><Name>YieldTypeToMirror</Name><Value>YIELD_PRODUCTION</Value></Row>
+    <Row><ModifierId>MC_JIANG_ARMORY_ENCAMPMENT_FOOD_FROM_ADJACENCY</ModifierId><Name>YieldTypeToGrant</Name><Value>YIELD_FOOD</Value></Row>
+    <Row><ModifierId>MC_JIANG_ARMORY_ENCAMPMENT_FOOD_FROM_ADJACENCY</ModifierId><Name>YieldTypeToMirror</Name><Value>YIELD_PRODUCTION</Value></Row>
+
+    <Row><ModifierId>MC_JIANG_CONGRESS_WORK_ECONOMY_FASTER</ModifierId><Name>Amount</Name><Value>100</Value></Row>
+    <Row><ModifierId>MC_JIANG_CONGRESS_WORK_ECONOMY_FASTER</ModifierId><Name>ProjectType</Name><Value>PROJECT_MC_WORK_ECONOMY</Value></Row>
+    <Row><ModifierId>MC_JIANG_CONGRESS_WORK_CULTURE_FASTER</ModifierId><Name>Amount</Name><Value>100</Value></Row>
+    <Row><ModifierId>MC_JIANG_CONGRESS_WORK_CULTURE_FASTER</ModifierId><Name>ProjectType</Name><Value>PROJECT_MC_WORK_CULTURE</Value></Row>
+    <Row><ModifierId>MC_JIANG_CONGRESS_WORK_TECH_FASTER</ModifierId><Name>Amount</Name><Value>100</Value></Row>
+    <Row><ModifierId>MC_JIANG_CONGRESS_WORK_TECH_FASTER</ModifierId><Name>ProjectType</Name><Value>PROJECT_MC_WORK_TECH</Value></Row>
+
+    <Row><ModifierId>MC_JIANG_RIVER_BUILDING_PRODUCTION</ModifierId><Name>Amount</Name><Value>30</Value></Row>
+    <Row><ModifierId>MC_JIANG_RIVER_DISTRICT_PRODUCTION</ModifierId><Name>Amount</Name><Value>30</Value></Row>
+    <Row><ModifierId>MC_JIANG_COMMERCIAL_HUB_RIVER_GOLD_UPGRADE</ModifierId><Name>Amount</Name><Value>3</Value></Row>
+    <Row><ModifierId>MC_JIANG_COMMERCIAL_HUB_RIVER_GOLD_UPGRADE</ModifierId><Name>Description</Name><Value>LOC_DISTRICT_MC_JIANG_RIVER_GOLD</Value></Row>
+    <Row><ModifierId>MC_JIANG_COMMERCIAL_HUB_RIVER_GOLD_UPGRADE</ModifierId><Name>DistrictType</Name><Value>DISTRICT_COMMERCIAL_HUB</Value></Row>
+    <Row><ModifierId>MC_JIANG_COMMERCIAL_HUB_RIVER_GOLD_UPGRADE</ModifierId><Name>YieldType</Name><Value>YIELD_GOLD</Value></Row>
+
+    <Row><ModifierId>MC_JIANG_J10_BONUS_VS_AIR</ModifierId><Name>Amount</Name><Value>20</Value></Row>
+  </ModifierArguments>
+
+  <RequirementSets>
+    <Row><RequirementSetId>MC_JIANG_REQSET_CAMPUS_HAS_LIBRARY</RequirementSetId><RequirementSetType>REQUIREMENTSET_TEST_ALL</RequirementSetType></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_CAMPUS_HAS_UNIVERSITY</RequirementSetId><RequirementSetType>REQUIREMENTSET_TEST_ALL</RequirementSetType></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_BARRACKS</RequirementSetId><RequirementSetType>REQUIREMENTSET_TEST_ALL</RequirementSetType></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_STABLE</RequirementSetId><RequirementSetType>REQUIREMENTSET_TEST_ALL</RequirementSetType></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_ARMORY</RequirementSetId><RequirementSetType>REQUIREMENTSET_TEST_ALL</RequirementSetType></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_J10_VS_AIR</RequirementSetId><RequirementSetType>REQUIREMENTSET_TEST_ALL</RequirementSetType></Row>
+  </RequirementSets>
+
+  <RequirementSetRequirements>
+    <Row><RequirementSetId>MC_JIANG_REQSET_CAMPUS_HAS_LIBRARY</RequirementSetId><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_LIBRARY_DISTRICT</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_CAMPUS_HAS_LIBRARY</RequirementSetId><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_LIBRARY_BUILDING</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_CAMPUS_HAS_UNIVERSITY</RequirementSetId><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_UNIVERSITY_DISTRICT</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_CAMPUS_HAS_UNIVERSITY</RequirementSetId><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_UNIVERSITY_BUILDING</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_BARRACKS</RequirementSetId><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_BARRACKS_DISTRICT</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_BARRACKS</RequirementSetId><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_BARRACKS_BUILDING</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_STABLE</RequirementSetId><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_STABLE_DISTRICT</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_STABLE</RequirementSetId><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_STABLE_BUILDING</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_ARMORY</RequirementSetId><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_ARMORY_DISTRICT</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_ENCAMPMENT_HAS_ARMORY</RequirementSetId><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_ARMORY_BUILDING</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_J10_VS_AIR</RequirementSetId><RequirementId>MC_JIANG_REQ_UNIT_IS_J10</RequirementId></Row>
+    <Row><RequirementSetId>MC_JIANG_REQSET_J10_VS_AIR</RequirementSetId><RequirementId>MC_JIANG_REQ_OPPONENT_IS_AIR</RequirementId></Row>
+  </RequirementSetRequirements>
+
+  <Requirements>
+    <Row><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_LIBRARY_DISTRICT</RequirementId><RequirementType>REQUIREMENT_DISTRICT_TYPE_MATCHES</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_LIBRARY_BUILDING</RequirementId><RequirementType>REQUIREMENT_CITY_HAS_BUILDING</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_UNIVERSITY_DISTRICT</RequirementId><RequirementType>REQUIREMENT_DISTRICT_TYPE_MATCHES</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_UNIVERSITY_BUILDING</RequirementId><RequirementType>REQUIREMENT_CITY_HAS_BUILDING</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_BARRACKS_DISTRICT</RequirementId><RequirementType>REQUIREMENT_DISTRICT_TYPE_MATCHES</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_BARRACKS_BUILDING</RequirementId><RequirementType>REQUIREMENT_CITY_HAS_BUILDING</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_STABLE_DISTRICT</RequirementId><RequirementType>REQUIREMENT_DISTRICT_TYPE_MATCHES</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_STABLE_BUILDING</RequirementId><RequirementType>REQUIREMENT_CITY_HAS_BUILDING</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_ARMORY_DISTRICT</RequirementId><RequirementType>REQUIREMENT_DISTRICT_TYPE_MATCHES</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_ARMORY_BUILDING</RequirementId><RequirementType>REQUIREMENT_CITY_HAS_BUILDING</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_UNIT_IS_J10</RequirementId><RequirementType>REQUIREMENT_UNIT_TYPE_MATCHES</RequirementType></Row>
+    <Row><RequirementId>MC_JIANG_REQ_OPPONENT_IS_AIR</RequirementId><RequirementType>REQUIREMENT_OPPONENT_UNIT_DOMAIN_MATCHES</RequirementType></Row>
+  </Requirements>
+
+  <RequirementArguments>
+    <Row><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_LIBRARY_DISTRICT</RequirementId><Name>DistrictType</Name><Value>DISTRICT_CAMPUS</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_LIBRARY_BUILDING</RequirementId><Name>BuildingType</Name><Value>BUILDING_LIBRARY</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_UNIVERSITY_DISTRICT</RequirementId><Name>DistrictType</Name><Value>DISTRICT_CAMPUS</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_CAMPUS_HAS_UNIVERSITY_BUILDING</RequirementId><Name>BuildingType</Name><Value>BUILDING_UNIVERSITY</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_BARRACKS_DISTRICT</RequirementId><Name>DistrictType</Name><Value>DISTRICT_ENCAMPMENT</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_BARRACKS_BUILDING</RequirementId><Name>BuildingType</Name><Value>BUILDING_BARRACKS</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_STABLE_DISTRICT</RequirementId><Name>DistrictType</Name><Value>DISTRICT_ENCAMPMENT</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_STABLE_BUILDING</RequirementId><Name>BuildingType</Name><Value>BUILDING_STABLE</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_ARMORY_DISTRICT</RequirementId><Name>DistrictType</Name><Value>DISTRICT_ENCAMPMENT</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_ENCAMPMENT_HAS_ARMORY_BUILDING</RequirementId><Name>BuildingType</Name><Value>BUILDING_ARMORY</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_UNIT_IS_J10</RequirementId><Name>UnitType</Name><Value>UNIT_JIANG_J10</Value></Row>
+    <Row><RequirementId>MC_JIANG_REQ_OPPONENT_IS_AIR</RequirementId><Name>UnitDomain</Name><Value>DOMAIN_AIR</Value></Row>
+  </RequirementArguments>
+
+  <TraitModifiers>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_CAMPUS_CULTURE_FROM_ADJACENCY</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_ENCAMPMENT_CULTURE_FROM_ADJACENCY</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_LIBRARY_CAMPUS_PRODUCTION_FROM_ADJACENCY</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_UNIVERSITY_CAMPUS_FOOD_FROM_ADJACENCY</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_BARRACKS_ENCAMPMENT_PRODUCTION_FROM_ADJACENCY</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_STABLE_ENCAMPMENT_PRODUCTION_FROM_ADJACENCY</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_ARMORY_ENCAMPMENT_FOOD_FROM_ADJACENCY</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_CONGRESS_WORK_ECONOMY_FASTER</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_CONGRESS_WORK_CULTURE_FASTER</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_CONGRESS_WORK_TECH_FASTER</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_RIVER_BUILDING_PRODUCTION</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_RIVER_DISTRICT_PRODUCTION</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_THREE_REPRESENTS</TraitType><ModifierId>MC_JIANG_COMMERCIAL_HUB_RIVER_GOLD_UPGRADE</ModifierId></Row>
+    <Row><TraitType>TRAIT_LEADER_JIANG_J10</TraitType><ModifierId>MC_JIANG_J10_BONUS_VS_AIR</ModifierId></Row>
+  </TraitModifiers>
+
+</GameData>

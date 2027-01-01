@@ -88,6 +88,7 @@
 				<Element text="UI/UI_Leaders.blp"/>
 				<Element text="UI/QianUI.blp"/>
 				<Element text="UI/HuUI.blp"/>
+				<Element text="UI/JiangUI.blp"/>
 			</PackageDependencies>
 		</Element>
 	</LibraryDependencies>
